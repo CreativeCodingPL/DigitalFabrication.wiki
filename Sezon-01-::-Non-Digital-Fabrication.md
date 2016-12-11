@@ -1,6 +1,36 @@
 # Sezon 01 :: Non Digital Fabrication
 
-## Materiały pomocnicze
+## Poruszone zagadnienia
+Konstruowanie mechanizmu przenoszącego obiekt z punktu A do B.
+
+## Dostępne materiały do budowy mechanizmu
+- [x] pinezki
+- [x] klej-guma do wieszania plakatów
+- [x] patyczki do szaszłyków
+- [x] ryza papieru A4 
+- [x] nożyki do papieru
+- [x] klej roślinny
+- [x] spinacze do papieru
+- [x] zszywacz i zszywki
+- [x] klej na gorąco - pistolet
+- [x] pianka architektoniczna (5 arkuszy B2)
+- [x] brystol (5 arkuszy A2)
+- [x] kalka techniczna
+- [x] papier pergaminowy (5 akruszy)
+- [x] ołówki i gumki albo flamastry
+- [x] sznurek / nitka
+- [x] karton szary - grubszy (5 arkuszy)
+- [x] karton biały - cieńszy (5 arkuszy)
+- [x] gumki recepturki
+- [x] linijki / ekierki
+- [x] cyrkiel
+- [x] drucik florystyczny miękki
+- [x] trytytki
+- [x] zabezpieczenie powierzchni pracy (płyty mdf albo podkładki do cięcia)
+- [x] taśma klejąca papierowa
+- [x] taśma klejąca srebrna
+
+## Materiały wprowadzające
 
 ### machine gun
 * https://www.youtube.com/watch?v=8E2qQW--18g
