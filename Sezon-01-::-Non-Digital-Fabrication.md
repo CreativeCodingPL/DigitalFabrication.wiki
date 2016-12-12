@@ -75,5 +75,5 @@ Konstruowanie mechanizmu przenoszącego obiekt z punktu A do B.
 * https://www.youtube.com/watch?v=kKSDgIhc8GI
 * https://www.youtube.com/watch?v=0_22x26qYPA
 
-### reverse engineering 
+### Computational Design of Mechanical Characters
 * https://www.youtube.com/watch?v=DfznnKUwywQ
