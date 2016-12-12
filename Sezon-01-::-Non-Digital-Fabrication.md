@@ -71,8 +71,10 @@ Konstruowanie mechanizmu przenoszącego obiekt z punktu A do B.
 * https://www.youtube.com/watch?v=WXJ6VbAGP7A
 * https://www.youtube.com/watch?v=iLyDtxFeevE
 
-### kinetic sculpture
+### Series of robots and "new forms of life" using Theo Jansen mechanism
 * https://www.youtube.com/watch?v=kKSDgIhc8GI
+
+### kinetic sculpture 
 * https://www.youtube.com/watch?v=0_22x26qYPA
 
 ### Computational Design of Mechanical Characters
